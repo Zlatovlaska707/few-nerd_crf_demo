@@ -1,0 +1,861 @@
+{
+  "experiment": {
+    "dataset": "DFKI-SLT/few-nerd",
+    "dataset_config": "supervised",
+    "level": "fine",
+    "seed": 42,
+    "sentences": {
+      "train": 20000,
+      "validation": 1500,
+      "test": 1000
+    },
+    "iterations": 40,
+    "c1": 0.1,
+    "c2": 0.5,
+    "validation_f1": 0.474140341067934
+  },
+  "CRF": {
+    "precision": 0.5032527881040892,
+    "recall": 0.4338942307692308,
+    "f1": 0.4660068846815835,
+    "token_accuracy": 0.8745875931733942,
+    "per_type": {
+      "art-broadcastprogram": {
+        "precision": 0.2727272727272727,
+        "recall": 0.17647058823529413,
+        "f1-score": 0.21428571428571427,
+        "support": 17
+      },
+      "art-film": {
+        "precision": 0.34615384615384615,
+        "recall": 0.5294117647058824,
+        "f1-score": 0.41860465116279066,
+        "support": 17
+      },
+      "art-music": {
+        "precision": 0.40625,
+        "recall": 0.5416666666666666,
+        "f1-score": 0.46428571428571425,
+        "support": 24
+      },
+      "art-other": {
+        "precision": 0.14285714285714285,
+        "recall": 0.07692307692307693,
+        "f1-score": 0.1,
+        "support": 13
+      },
+      "art-painting": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1
+      },
+      "art-writtenart": {
+        "precision": 0.2916666666666667,
+        "recall": 0.17073170731707318,
+        "f1-score": 0.21538461538461542,
+        "support": 41
+      },
+      "building-airport": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 6
+      },
+      "building-hospital": {
+        "precision": 0.8333333333333334,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.7692307692307692,
+        "support": 7
+      },
+      "building-hotel": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 2
+      },
+      "building-library": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 4
+      },
+      "building-other": {
+        "precision": 0.46,
+        "recall": 0.35384615384615387,
+        "f1-score": 0.4,
+        "support": 65
+      },
+      "building-restaurant": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+      },
+      "building-sportsfacility": {
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1-score": 0.28571428571428575,
+        "support": 8
+      },
+      "building-theater": {
+        "precision": 0.8888888888888888,
+        "recall": 0.6153846153846154,
+        "f1-score": 0.7272727272727274,
+        "support": 13
+      },
+      "event-attack/battle/war/militaryconflict": {
+        "precision": 0.625,
+        "recall": 0.625,
+        "f1-score": 0.625,
+        "support": 24
+      },
+      "event-disaster": {
+        "precision": 0.6,
+        "recall": 0.3,
+        "f1-score": 0.4,
+        "support": 10
+      },
+      "event-election": {
+        "precision": 1.0,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.2857142857142857,
+        "support": 6
+      },
+      "event-other": {
+        "precision": 0.3076923076923077,
+        "recall": 0.19047619047619047,
+        "f1-score": 0.23529411764705882,
+        "support": 21
+      },
+      "event-protest": {
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1-score": 0.28571428571428575,
+        "support": 4
+      },
+      "event-sportsevent": {
+        "precision": 0.5161290322580645,
+        "recall": 0.43243243243243246,
+        "f1-score": 0.47058823529411764,
+        "support": 37
+      },
+      "location-GPE": {
+        "precision": 0.6361185983827493,
+        "recall": 0.7946127946127947,
+        "f1-score": 0.7065868263473054,
+        "support": 594
+      },
+      "location-bodiesofwater": {
+        "precision": 0.7419354838709677,
+        "recall": 0.6052631578947368,
+        "f1-score": 0.6666666666666666,
+        "support": 38
+      },
+      "location-island": {
+        "precision": 0.6,
+        "recall": 0.2,
+        "f1-score": 0.3,
+        "support": 15
+      },
+      "location-mountain": {
+        "precision": 0.6,
+        "recall": 0.46153846153846156,
+        "f1-score": 0.5217391304347826,
+        "support": 13
+      },
+      "location-other": {
+        "precision": 0.36,
+        "recall": 0.13846153846153847,
+        "f1-score": 0.2,
+        "support": 65
+      },
+      "location-park": {
+        "precision": 0.7333333333333333,
+        "recall": 0.7857142857142857,
+        "f1-score": 0.7586206896551724,
+        "support": 14
+      },
+      "location-road/railway/highway/transit": {
+        "precision": 0.5555555555555556,
+        "recall": 0.4166666666666667,
+        "f1-score": 0.4761904761904762,
+        "support": 36
+      },
+      "organization-company": {
+        "precision": 0.30985915492957744,
+        "recall": 0.2682926829268293,
+        "f1-score": 0.2875816993464052,
+        "support": 82
+      },
+      "organization-education": {
+        "precision": 0.5957446808510638,
+        "recall": 0.4827586206896552,
+        "f1-score": 0.5333333333333333,
+        "support": 58
+      },
+      "organization-government/governmentagency": {
+        "precision": 0.4074074074074074,
+        "recall": 0.25,
+        "f1-score": 0.30985915492957744,
+        "support": 44
+      },
+      "organization-media/newspaper": {
+        "precision": 0.625,
+        "recall": 0.46875,
+        "f1-score": 0.5357142857142857,
+        "support": 32
+      },
+      "organization-other": {
+        "precision": 0.3673469387755102,
+        "recall": 0.3025210084033613,
+        "f1-score": 0.3317972350230415,
+        "support": 119
+      },
+      "organization-politicalparty": {
+        "precision": 0.5882352941176471,
+        "recall": 0.4,
+        "f1-score": 0.4761904761904762,
+        "support": 25
+      },
+      "organization-religion": {
+        "precision": 0.75,
+        "recall": 0.3,
+        "f1-score": 0.4285714285714285,
+        "support": 10
+      },
+      "organization-showorganization": {
+        "precision": 0.2,
+        "recall": 0.125,
+        "f1-score": 0.15384615384615385,
+        "support": 8
+      },
+      "organization-sportsleague": {
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "f1-score": 0.4,
+        "support": 12
+      },
+      "organization-sportsteam": {
+        "precision": 0.54,
+        "recall": 0.421875,
+        "f1-score": 0.4736842105263158,
+        "support": 64
+      },
+      "other-astronomything": {
+        "precision": 0.9166666666666666,
+        "recall": 0.39285714285714285,
+        "f1-score": 0.55,
+        "support": 28
+      },
+      "other-award": {
+        "precision": 0.391304347826087,
+        "recall": 0.3,
+        "f1-score": 0.33962264150943394,
+        "support": 30
+      },
+      "other-biologything": {
+        "precision": 0.5882352941176471,
+        "recall": 0.425531914893617,
+        "f1-score": 0.49382716049382713,
+        "support": 47
+      },
+      "other-chemicalthing": {
+        "precision": 0.6,
+        "recall": 0.25,
+        "f1-score": 0.35294117647058826,
+        "support": 24
+      },
+      "other-currency": {
+        "precision": 0.7272727272727273,
+        "recall": 0.38095238095238093,
+        "f1-score": 0.5,
+        "support": 21
+      },
+      "other-disease": {
+        "precision": 0.5,
+        "recall": 0.3181818181818182,
+        "f1-score": 0.3888888888888889,
+        "support": 22
+      },
+      "other-educationaldegree": {
+        "precision": 0.5,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.25,
+        "support": 6
+      },
+      "other-god": {
+        "precision": 0.2,
+        "recall": 0.08333333333333333,
+        "f1-score": 0.11764705882352941,
+        "support": 12
+      },
+      "other-language": {
+        "precision": 0.5294117647058824,
+        "recall": 0.36,
+        "f1-score": 0.42857142857142855,
+        "support": 25
+      },
+      "other-law": {
+        "precision": 0.5294117647058824,
+        "recall": 0.5294117647058824,
+        "f1-score": 0.5294117647058824,
+        "support": 17
+      },
+      "other-livingthing": {
+        "precision": 0.6,
+        "recall": 0.1875,
+        "f1-score": 0.2857142857142857,
+        "support": 16
+      },
+      "other-medical": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6
+      },
+      "person-actor": {
+        "precision": 0.3333333333333333,
+        "recall": 0.17857142857142858,
+        "f1-score": 0.23255813953488372,
+        "support": 28
+      },
+      "person-artist/author": {
+        "precision": 0.4339622641509434,
+        "recall": 0.24731182795698925,
+        "f1-score": 0.31506849315068497,
+        "support": 93
+      },
+      "person-athlete": {
+        "precision": 0.4117647058823529,
+        "recall": 0.22826086956521738,
+        "f1-score": 0.2937062937062937,
+        "support": 92
+      },
+      "person-director": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.8888888888888888,
+        "support": 9
+      },
+      "person-other": {
+        "precision": 0.30685920577617326,
+        "recall": 0.44502617801047123,
+        "f1-score": 0.36324786324786323,
+        "support": 191
+      },
+      "person-politician": {
+        "precision": 0.3783783783783784,
+        "recall": 0.23728813559322035,
+        "f1-score": 0.2916666666666667,
+        "support": 59
+      },
+      "person-scholar": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 25
+      },
+      "person-soldier": {
+        "precision": 0.5,
+        "recall": 0.0625,
+        "f1-score": 0.1111111111111111,
+        "support": 16
+      },
+      "product-airplane": {
+        "precision": 0.5,
+        "recall": 0.08695652173913043,
+        "f1-score": 0.14814814814814817,
+        "support": 23
+      },
+      "product-car": {
+        "precision": 0.5833333333333334,
+        "recall": 0.4375,
+        "f1-score": 0.5,
+        "support": 16
+      },
+      "product-food": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 16
+      },
+      "product-game": {
+        "precision": 0.6,
+        "recall": 0.2,
+        "f1-score": 0.3,
+        "support": 15
+      },
+      "product-other": {
+        "precision": 0.21875,
+        "recall": 0.14583333333333334,
+        "f1-score": 0.17500000000000002,
+        "support": 48
+      },
+      "product-ship": {
+        "precision": 0.42857142857142855,
+        "recall": 0.23076923076923078,
+        "f1-score": 0.3,
+        "support": 13
+      },
+      "product-software": {
+        "precision": 0.3333333333333333,
+        "recall": 0.08,
+        "f1-score": 0.12903225806451613,
+        "support": 25
+      },
+      "product-train": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0
+      },
+      "product-weapon": {
+        "precision": 0.08333333333333333,
+        "recall": 0.07692307692307693,
+        "f1-score": 0.08,
+        "support": 13
+      },
+      "micro avg": {
+        "precision": 0.5032527881040892,
+        "recall": 0.4338942307692308,
+        "f1-score": 0.4660068846815835,
+        "support": 2496
+      },
+      "macro avg": {
+        "precision": 0.4755158440617837,
+        "recall": 0.3207830450523726,
+        "f1-score": 0.36585352969679136,
+        "support": 2496
+      },
+      "weighted avg": {
+        "precision": 0.4860604850922235,
+        "recall": 0.4338942307692308,
+        "f1-score": 0.4401162303279285,
+        "support": 2496
+      }
+    }
+  },
+  "Dictionary": {
+    "precision": 0.20038910505836577,
+    "recall": 0.2063301282051282,
+    "f1": 0.20331622581918674,
+    "token_accuracy": 0.8152417416805833,
+    "per_type": {
+      "art-broadcastprogram": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 17
+      },
+      "art-film": {
+        "precision": 0.08333333333333333,
+        "recall": 0.058823529411764705,
+        "f1-score": 0.06896551724137931,
+        "support": 17
+      },
+      "art-music": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 24
+      },
+      "art-other": {
+        "precision": 0.07692307692307693,
+        "recall": 0.07692307692307693,
+        "f1-score": 0.07692307692307693,
+        "support": 13
+      },
+      "art-painting": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1
+      },
+      "art-writtenart": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 41
+      },
+      "building-airport": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6
+      },
+      "building-hospital": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 7
+      },
+      "building-hotel": {
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "f1-score": 0.4,
+        "support": 2
+      },
+      "building-library": {
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "f1-score": 0.4,
+        "support": 4
+      },
+      "building-other": {
+        "precision": 0.04,
+        "recall": 0.06153846153846154,
+        "f1-score": 0.04848484848484848,
+        "support": 65
+      },
+      "building-restaurant": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11
+      },
+      "building-sportsfacility": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 8
+      },
+      "building-theater": {
+        "precision": 0.058823529411764705,
+        "recall": 0.07692307692307693,
+        "f1-score": 0.06666666666666667,
+        "support": 13
+      },
+      "event-attack/battle/war/militaryconflict": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 24
+      },
+      "event-disaster": {
+        "precision": 0.08333333333333333,
+        "recall": 0.1,
+        "f1-score": 0.0909090909090909,
+        "support": 10
+      },
+      "event-election": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6
+      },
+      "event-other": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 21
+      },
+      "event-protest": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4
+      },
+      "event-sportsevent": {
+        "precision": 0.07407407407407407,
+        "recall": 0.10810810810810811,
+        "f1-score": 0.0879120879120879,
+        "support": 37
+      },
+      "location-GPE": {
+        "precision": 0.4564032697547684,
+        "recall": 0.563973063973064,
+        "f1-score": 0.5045180722891567,
+        "support": 594
+      },
+      "location-bodiesofwater": {
+        "precision": 0.05,
+        "recall": 0.05263157894736842,
+        "f1-score": 0.05128205128205128,
+        "support": 38
+      },
+      "location-island": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 15
+      },
+      "location-mountain": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 13
+      },
+      "location-other": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 65
+      },
+      "location-park": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 14
+      },
+      "location-road/railway/highway/transit": {
+        "precision": 0.041666666666666664,
+        "recall": 0.05555555555555555,
+        "f1-score": 0.04761904761904762,
+        "support": 36
+      },
+      "organization-company": {
+        "precision": 0.12,
+        "recall": 0.10975609756097561,
+        "f1-score": 0.11464968152866242,
+        "support": 82
+      },
+      "organization-education": {
+        "precision": 0.04672897196261682,
+        "recall": 0.08620689655172414,
+        "f1-score": 0.06060606060606061,
+        "support": 58
+      },
+      "organization-government/governmentagency": {
+        "precision": 0.05,
+        "recall": 0.045454545454545456,
+        "f1-score": 0.04761904761904762,
+        "support": 44
+      },
+      "organization-media/newspaper": {
+        "precision": 0.10526315789473684,
+        "recall": 0.0625,
+        "f1-score": 0.0784313725490196,
+        "support": 32
+      },
+      "organization-other": {
+        "precision": 0.05154639175257732,
+        "recall": 0.04201680672268908,
+        "f1-score": 0.0462962962962963,
+        "support": 119
+      },
+      "organization-politicalparty": {
+        "precision": 0.2,
+        "recall": 0.16,
+        "f1-score": 0.17777777777777778,
+        "support": 25
+      },
+      "organization-religion": {
+        "precision": 0.25,
+        "recall": 0.4,
+        "f1-score": 0.3076923076923077,
+        "support": 10
+      },
+      "organization-showorganization": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 8
+      },
+      "organization-sportsleague": {
+        "precision": 0.13043478260869565,
+        "recall": 0.25,
+        "f1-score": 0.1714285714285714,
+        "support": 12
+      },
+      "organization-sportsteam": {
+        "precision": 0.23809523809523808,
+        "recall": 0.15625,
+        "f1-score": 0.18867924528301888,
+        "support": 64
+      },
+      "other-astronomything": {
+        "precision": 0.3181818181818182,
+        "recall": 0.25,
+        "f1-score": 0.28,
+        "support": 28
+      },
+      "other-award": {
+        "precision": 0.02127659574468085,
+        "recall": 0.03333333333333333,
+        "f1-score": 0.025974025974025972,
+        "support": 30
+      },
+      "other-biologything": {
+        "precision": 0.5,
+        "recall": 0.3404255319148936,
+        "f1-score": 0.4050632911392405,
+        "support": 47
+      },
+      "other-chemicalthing": {
+        "precision": 0.35,
+        "recall": 0.2916666666666667,
+        "f1-score": 0.31818181818181823,
+        "support": 24
+      },
+      "other-currency": {
+        "precision": 0.6842105263157895,
+        "recall": 0.6190476190476191,
+        "f1-score": 0.6500000000000001,
+        "support": 21
+      },
+      "other-disease": {
+        "precision": 0.2727272727272727,
+        "recall": 0.2727272727272727,
+        "f1-score": 0.2727272727272727,
+        "support": 22
+      },
+      "other-educationaldegree": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6
+      },
+      "other-god": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 12
+      },
+      "other-language": {
+        "precision": 0.4,
+        "recall": 0.32,
+        "f1-score": 0.35555555555555557,
+        "support": 25
+      },
+      "other-law": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 17
+      },
+      "other-livingthing": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 16
+      },
+      "other-medical": {
+        "precision": 0.2222222222222222,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.26666666666666666,
+        "support": 6
+      },
+      "person-actor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 28
+      },
+      "person-artist/author": {
+        "precision": 0.10126582278481013,
+        "recall": 0.08602150537634409,
+        "f1-score": 0.09302325581395347,
+        "support": 93
+      },
+      "person-athlete": {
+        "precision": 0.13043478260869565,
+        "recall": 0.09782608695652174,
+        "f1-score": 0.11180124223602485,
+        "support": 92
+      },
+      "person-director": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 9
+      },
+      "person-other": {
+        "precision": 0.07746478873239436,
+        "recall": 0.11518324607329843,
+        "f1-score": 0.09263157894736841,
+        "support": 191
+      },
+      "person-politician": {
+        "precision": 0.10256410256410256,
+        "recall": 0.06779661016949153,
+        "f1-score": 0.08163265306122448,
+        "support": 59
+      },
+      "person-scholar": {
+        "precision": 0.16666666666666666,
+        "recall": 0.04,
+        "f1-score": 0.06451612903225806,
+        "support": 25
+      },
+      "person-soldier": {
+        "precision": 0.08333333333333333,
+        "recall": 0.0625,
+        "f1-score": 0.07142857142857144,
+        "support": 16
+      },
+      "product-airplane": {
+        "precision": 0.1,
+        "recall": 0.043478260869565216,
+        "f1-score": 0.06060606060606061,
+        "support": 23
+      },
+      "product-car": {
+        "precision": 0.14285714285714285,
+        "recall": 0.1875,
+        "f1-score": 0.16216216216216214,
+        "support": 16
+      },
+      "product-food": {
+        "precision": 0.1,
+        "recall": 0.0625,
+        "f1-score": 0.07692307692307693,
+        "support": 16
+      },
+      "product-game": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 15
+      },
+      "product-other": {
+        "precision": 0.16666666666666666,
+        "recall": 0.08333333333333333,
+        "f1-score": 0.1111111111111111,
+        "support": 48
+      },
+      "product-ship": {
+        "precision": 0.3333333333333333,
+        "recall": 0.15384615384615385,
+        "f1-score": 0.21052631578947367,
+        "support": 13
+      },
+      "product-software": {
+        "precision": 0.07142857142857142,
+        "recall": 0.04,
+        "f1-score": 0.05128205128205128,
+        "support": 25
+      },
+      "product-train": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0
+      },
+      "product-weapon": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 13
+      },
+      "micro avg": {
+        "precision": 0.20038910505836577,
+        "recall": 0.2063301282051282,
+        "f1-score": 0.20331622581918674,
+        "support": 2496
+      },
+      "macro avg": {
+        "precision": 0.10860494149462195,
+        "recall": 0.10556332956542784,
+        "f1-score": 0.10300414634463764,
+        "support": 2496
+      },
+      "weighted avg": {
+        "precision": 0.19055837613067333,
+        "recall": 0.2063301282051282,
+        "f1-score": 0.19430667252070566,
+        "support": 2496
+      }
+    }
+  }
+}
